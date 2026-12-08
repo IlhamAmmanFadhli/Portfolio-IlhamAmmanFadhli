@@ -9744,3 +9744,50 @@ body {
     }
 
 }
+
+/* ==========================================
+   AUTOMOTIVE DASHBOARD — MOBILE VIEW
+   Desktop tidak berubah
+========================================== */
+
+@media screen and (max-width: 650px) {
+
+    #project-01 .project-heading {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    #project-01 .project-visual {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    #project-01 .project-image-frame {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+
+        overflow-x: auto !important;
+        overflow-y: hidden !important;
+
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior-x: contain;
+
+        border-radius: 10px;
+    }
+
+    #project-01 .project-image-frame img {
+        display: block !important;
+
+        width: 850px !important;
+        min-width: 850px !important;
+        max-width: none !important;
+
+        height: auto !important;
+        max-height: none !important;
+
+        object-fit: contain !important;
+        transform: none !important;
+    }
+
+}
