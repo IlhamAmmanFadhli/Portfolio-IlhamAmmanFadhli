@@ -9446,3 +9446,301 @@ body {
     }
 
 }
+
+/* ==========================================
+   MOBILE RESPONSIVE — PORTFOLIO FIX
+   KHUSUS TAMPILAN HP
+========================================== */
+
+@media screen and (max-width: 767px) {
+
+    /* GLOBAL MOBILE */
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+
+    * {
+        box-sizing: border-box;
+    }
+
+    main {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    /* SELURUH SECTION */
+    main > section {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+
+        height: auto !important;
+        min-height: 100svh !important;
+
+        margin: 0 !important;
+    }
+
+    main > section > div:first-child {
+        min-width: 0 !important;
+        max-width: 100% !important;
+    }
+
+
+    /* ======================================
+       PAGE 01 — COVER
+    ====================================== */
+
+    #home {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 20px !important;
+        padding: 35px 6% !important;
+    }
+
+    .cover-title {
+        font-size: clamp(38px, 10vw, 65px) !important;
+        letter-spacing: -2px !important;
+    }
+
+    .cover-content .cover-name {
+        font-size: clamp(24px, 7vw, 38px) !important;
+    }
+
+    .hero-visual {
+        width: 100% !important;
+        height: 420px !important;
+        min-width: 0 !important;
+    }
+
+    .hero-visual .portrait {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: 100% !important;
+        object-fit: contain !important;
+        transform: none !important;
+    }
+
+
+    /* ======================================
+       PAGE 04 — SKILLS & TOOLS
+    ====================================== */
+
+    #skills {
+        display: block !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+
+        padding: 35px 6% !important;
+
+        background: #102B50 !important;
+    }
+
+    #skills .skills-container {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        margin: 0 auto !important;
+    }
+
+    #skills .skills-heading-row {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 12px !important;
+        margin-bottom: 25px !important;
+    }
+
+    #skills .skills-heading-row h2 {
+        font-size: 38px !important;
+        line-height: 1.1 !important;
+    }
+
+    #skills .skills-grid {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        width: 100% !important;
+        gap: 14px !important;
+    }
+
+    #skills .skill-group {
+        width: 100% !important;
+        min-width: 0 !important;
+        padding: 20px !important;
+    }
+
+    #skills .tools-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        gap: 15px !important;
+    }
+
+    #skills .tool-icon {
+        width: 48px !important;
+        height: 48px !important;
+    }
+
+    #skills .tool-item > span {
+        font-size: 11px !important;
+    }
+
+    #skills .skills-bottom {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 25px !important;
+    }
+
+    #skills .skill-tags {
+        display: flex !important;
+        flex-wrap: wrap !important;
+    }
+
+
+    /* ======================================
+       PAGE 05 — SHOWROOM SALES
+    ====================================== */
+
+    #project-01 {
+        display: block !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+
+        padding: 35px 5% !important;
+    }
+
+    #project-01 .project-container {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    #project-01 .project-heading {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 25px !important;
+        width: 100% !important;
+    }
+
+    #project-01 .project-intro,
+    #project-01 .project-visual {
+        grid-column: auto !important;
+        grid-row: auto !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+
+        position: relative !important;
+        inset: auto !important;
+
+        transform: none !important;
+    }
+
+    #project-01 .project-intro h2 {
+        font-size: 38px !important;
+    }
+
+    #project-01 .project-intro > p {
+        font-size: 13px !important;
+        line-height: 1.7 !important;
+    }
+
+
+    /* FIX DASHBOARD TERLALU BESAR */
+
+    #project-01 .project-image-frame {
+        display: block !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+
+        height: auto !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        overflow: hidden !important;
+        transform: none !important;
+    }
+
+    #project-01 .project-image-frame img {
+        display: block !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+
+        height: auto !important;
+        max-height: none !important;
+
+        position: static !important;
+
+        margin: 0 !important;
+
+        transform: none !important;
+        scale: none !important;
+        translate: none !important;
+
+        object-fit: contain !important;
+    }
+
+
+    /* DATASET */
+
+    #project-01 .project-metrics {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+
+        margin: 20px 0 !important;
+    }
+
+
+    /* KEY FINDINGS */
+
+    #project-01 .project-findings {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    #project-01 .findings-grid {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 12px !important;
+    }
+
+    #project-01 .finding-card {
+        width: 100% !important;
+        padding: 15px !important;
+    }
+
+    #project-01 .finding-card p {
+        font-size: 12px !important;
+        line-height: 1.6 !important;
+    }
+
+
+    /* FOOTER MOBILE */
+
+    .hero-footer,
+    .skills-footer,
+    .project-footer {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        flex-wrap: wrap !important;
+        gap: 10px !important;
+
+        font-size: 8px !important;
+    }
+
+}
