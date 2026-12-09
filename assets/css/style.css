@@ -9446,3 +9446,4540 @@ body {
     }
 
 }
+
+/* ==========================================
+   MOBILE RESPONSIVE — PORTFOLIO FIX
+   KHUSUS TAMPILAN HP
+========================================== */
+
+@media screen and (max-width: 767px) {
+
+    /* GLOBAL MOBILE */
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+
+    * {
+        box-sizing: border-box;
+    }
+
+    main {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    /* SELURUH SECTION */
+    main > section {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+
+        height: auto !important;
+        min-height: 100svh !important;
+
+        margin: 0 !important;
+    }
+
+    main > section > div:first-child {
+        min-width: 0 !important;
+        max-width: 100% !important;
+    }
+
+
+    /* ======================================
+       PAGE 01 — COVER
+    ====================================== */
+
+    #home {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 20px !important;
+        padding: 35px 6% !important;
+    }
+
+    .cover-title {
+        font-size: clamp(38px, 10vw, 65px) !important;
+        letter-spacing: -2px !important;
+    }
+
+    .cover-content .cover-name {
+        font-size: clamp(24px, 7vw, 38px) !important;
+    }
+
+    .hero-visual {
+        width: 100% !important;
+        height: 420px !important;
+        min-width: 0 !important;
+    }
+
+    .hero-visual .portrait {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: 100% !important;
+        object-fit: contain !important;
+        transform: none !important;
+    }
+
+
+    /* ======================================
+       PAGE 04 — SKILLS & TOOLS
+    ====================================== */
+
+    #skills {
+        display: block !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+
+        padding: 35px 6% !important;
+
+        background: #102B50 !important;
+    }
+
+    #skills .skills-container {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+        margin: 0 auto !important;
+    }
+
+    #skills .skills-heading-row {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 12px !important;
+        margin-bottom: 25px !important;
+    }
+
+    #skills .skills-heading-row h2 {
+        font-size: 38px !important;
+        line-height: 1.1 !important;
+    }
+
+    #skills .skills-grid {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        width: 100% !important;
+        gap: 14px !important;
+    }
+
+    #skills .skill-group {
+        width: 100% !important;
+        min-width: 0 !important;
+        padding: 20px !important;
+    }
+
+    #skills .tools-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        gap: 15px !important;
+    }
+
+    #skills .tool-icon {
+        width: 48px !important;
+        height: 48px !important;
+    }
+
+    #skills .tool-item > span {
+        font-size: 11px !important;
+    }
+
+    #skills .skills-bottom {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 25px !important;
+    }
+
+    #skills .skill-tags {
+        display: flex !important;
+        flex-wrap: wrap !important;
+    }
+
+
+    /* ======================================
+       PAGE 05 — SHOWROOM SALES
+    ====================================== */
+
+    #project-01 {
+        display: block !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+
+        padding: 35px 5% !important;
+    }
+
+    #project-01 .project-container {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    #project-01 .project-heading {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 25px !important;
+        width: 100% !important;
+    }
+
+    #project-01 .project-intro,
+    #project-01 .project-visual {
+        grid-column: auto !important;
+        grid-row: auto !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+
+        position: relative !important;
+        inset: auto !important;
+
+        transform: none !important;
+    }
+
+    #project-01 .project-intro h2 {
+        font-size: 38px !important;
+    }
+
+    #project-01 .project-intro > p {
+        font-size: 13px !important;
+        line-height: 1.7 !important;
+    }
+
+
+    /* FIX DASHBOARD TERLALU BESAR */
+
+    #project-01 .project-image-frame {
+        display: block !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+
+        height: auto !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        overflow: hidden !important;
+        transform: none !important;
+    }
+
+    #project-01 .project-image-frame img {
+        display: block !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+
+        height: auto !important;
+        max-height: none !important;
+
+        position: static !important;
+
+        margin: 0 !important;
+
+        transform: none !important;
+        scale: none !important;
+        translate: none !important;
+
+        object-fit: contain !important;
+    }
+
+
+    /* DATASET */
+
+    #project-01 .project-metrics {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+
+        margin: 20px 0 !important;
+    }
+
+
+    /* KEY FINDINGS */
+
+    #project-01 .project-findings {
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    #project-01 .findings-grid {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 12px !important;
+    }
+
+    #project-01 .finding-card {
+        width: 100% !important;
+        padding: 15px !important;
+    }
+
+    #project-01 .finding-card p {
+        font-size: 12px !important;
+        line-height: 1.6 !important;
+    }
+
+
+    /* FOOTER MOBILE */
+
+    .hero-footer,
+    .skills-footer,
+    .project-footer {
+        width: 100% !important;
+        max-width: 100% !important;
+
+        flex-wrap: wrap !important;
+        gap: 10px !important;
+
+        font-size: 8px !important;
+    }
+
+}
+
+/* ==========================================
+   AUTOMOTIVE DASHBOARD — MOBILE VIEW
+   Desktop tidak berubah
+========================================== */
+
+@media screen and (max-width: 650px) {
+
+    #project-01 .project-heading {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    #project-01 .project-visual {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-width: 0 !important;
+    }
+
+    #project-01 .project-image-frame {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+
+        overflow-x: auto !important;
+        overflow-y: hidden !important;
+
+        -webkit-overflow-scrolling: touch;
+        overscroll-behavior-x: contain;
+
+        border-radius: 10px;
+    }
+
+    #project-01 .project-image-frame img {
+        display: block !important;
+
+        width: 850px !important;
+        min-width: 850px !important;
+        max-width: none !important;
+
+        height: auto !important;
+        max-height: none !important;
+
+        object-fit: contain !important;
+        transform: none !important;
+    }
+
+}
+
+
+/* ==========================================
+   PAGE 09 — LABORATORY DOCUMENTATION IMAGE
+========================================== */
+
+.lab-documentation .lab-photo-placeholder {
+    position: relative;
+    display: block !important;
+    width: 100%;
+    padding: 0 !important;
+    overflow: hidden;
+    border: none !important;
+    border-radius: 10px;
+}
+
+.lab-documentation .lab-activity-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 10px;
+}
+
+/* ==========================================
+   PAGE 06 — LAMPUNG FINAL LAYOUT
+========================================== */
+
+#project-02 {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 100svh !important;
+    max-height: none !important;
+
+    padding: 35px 0 25px !important;
+
+    display: flex !important;
+    align-items: center !important;
+}
+
+
+/* ==========================================
+   MAIN WRAPPER
+========================================== */
+
+#project-02 .lampung-wrap {
+    width: 92% !important;
+    max-width: 1440px !important;
+    min-width: 0 !important;
+
+    height: auto !important;
+    margin: 0 auto !important;
+}
+
+
+/* ==========================================
+   HEADER
+========================================== */
+
+#project-02 .lampung-header {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.15fr)
+                           minmax(0, 1fr) !important;
+
+    align-items: center !important;
+
+    gap: 30px !important;
+    margin-bottom: 18px !important;
+}
+
+#project-02 .lampung-heading {
+    min-width: 0 !important;
+}
+
+#project-02 .lampung-heading h2 {
+    font-size: clamp(36px, 3.4vw, 56px) !important;
+    line-height: 1.08 !important;
+}
+
+#project-02 .lampung-heading p {
+    font-size: 13px !important;
+    line-height: 1.7 !important;
+    max-width: 100% !important;
+}
+
+
+/* ==========================================
+   HEADER RIGHT
+========================================== */
+
+#project-02 .lampung-header-side {
+    display: grid !important;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+    width: 100% !important;
+    min-width: 0 !important;
+
+    gap: 10px !important;
+    align-items: stretch !important;
+}
+
+#project-02 .lampung-header-info {
+    width: 100% !important;
+    min-width: 0 !important;
+
+    padding: 12px 15px !important;
+}
+
+
+/* ==========================================
+   SYSTEM PERFORMANCE — RIGHT TOP
+========================================== */
+
+#project-02 .lampung-performance {
+    grid-column: 1 / -1 !important;
+
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+
+    gap: 8px !important;
+}
+
+#project-02 .lampung-performance-intro {
+    grid-column: 1 / -1 !important;
+
+    display: flex !important;
+    flex-direction: row !important;
+
+    align-items: center !important;
+    gap: 12px !important;
+}
+
+#project-02 .lampung-performance-intro strong {
+    font-size: 17px !important;
+}
+
+#project-02 .lampung-score-card {
+    width: 100% !important;
+    min-width: 0 !important;
+    padding: 10px 14px !important;
+}
+
+#project-02 .lampung-score-top strong {
+    font-size: 24px !important;
+}
+
+#project-02 .lampung-progress {
+    height: 6px !important;
+}
+
+
+/* ==========================================
+   MAIN CONTENT — THREE COLUMNS
+========================================== */
+
+#project-02 .lampung-content-grid {
+    display: grid !important;
+
+    grid-template-columns:
+        minmax(0, 1.8fr)
+        minmax(0, 0.85fr)
+        minmax(0, 1fr) !important;
+
+    grid-template-rows: auto 1fr !important;
+
+    gap: 12px !important;
+
+    align-items: stretch !important;
+
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+}
+
+#project-02 .lampung-panel {
+    width: 100% !important;
+    min-width: 0 !important;
+
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+
+    padding: 14px !important;
+
+    margin: 0 !important;
+
+    overflow: hidden !important;
+    border-radius: 14px !important;
+}
+
+#project-02 .lampung-panel-heading {
+    margin-bottom: 12px !important;
+    gap: 8px !important;
+}
+
+#project-02 .lampung-panel-heading h3 {
+    font-size: 19px !important;
+    line-height: 1.2 !important;
+}
+
+
+/* ==========================================
+   COLUMN 01 — SYSTEM ARCHITECTURE
+========================================== */
+
+#project-02 .lampung-architecture {
+    grid-column: 1 / 2 !important;
+    grid-row: 1 / 3 !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+}
+
+#project-02 .lampung-system-image {
+    display: block !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+
+    object-fit: contain !important;
+    object-position: center !important;
+
+    margin: 0 !important;
+
+    transform: none !important;
+    border-radius: 8px !important;
+}
+
+
+/* ==========================================
+   COLUMN 02 — TX & RX CIRCUIT
+========================================== */
+
+#project-02 .lampung-circuit-panel {
+    grid-column: 2 / 3 !important;
+    grid-row: 1 / 2 !important;
+}
+
+#project-02 .lampung-circuit-image {
+    display: block !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+
+    object-fit: contain !important;
+
+    margin: 0 !important;
+    transform: none !important;
+
+    border-radius: 8px !important;
+}
+
+
+/* ==========================================
+   COLUMN 03 — DOCUMENTATION 1:1
+========================================== */
+
+#project-02 .lampung-field-panel {
+    grid-column: 3 / 4 !important;
+    grid-row: 1 / 3 !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+}
+
+#project-02 .lampung-field-image {
+    display: block !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+
+    aspect-ratio: 1 / 1 !important;
+
+    object-fit: contain !important;
+    object-position: center !important;
+
+    margin: 0 !important;
+    transform: none !important;
+
+    border-radius: 8px !important;
+}
+
+#project-02 .lampung-field-panel p,
+#project-02 .lampung-image-caption {
+    font-size: 10px !important;
+    line-height: 1.6 !important;
+    margin-top: 10px !important;
+}
+
+
+/* ==========================================
+   TECHNOLOGY STACK — BELOW CIRCUIT
+========================================== */
+
+#project-02 .lampung-tech-panel {
+    grid-column: 2 / 3 !important;
+    grid-row: 2 / 3 !important;
+}
+
+#project-02 .lampung-tags {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 6px !important;
+}
+
+#project-02 .lampung-tags span {
+    padding: 6px 8px !important;
+    font-size: 10px !important;
+}
+
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+#project-02 .lampung-footer {
+    width: 100% !important;
+
+    margin-top: 16px !important;
+    padding-top: 12px !important;
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media screen and (max-width: 900px) {
+
+    #project-02 {
+        height: auto !important;
+        padding: 35px 0 !important;
+    }
+
+    #project-02 .lampung-header {
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 20px !important;
+    }
+
+    #project-02 .lampung-content-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+        grid-template-rows: auto !important;
+    }
+
+    #project-02 .lampung-architecture,
+    #project-02 .lampung-circuit-panel,
+    #project-02 .lampung-field-panel,
+    #project-02 .lampung-tech-panel {
+        grid-column: auto !important;
+        grid-row: auto !important;
+    }
+
+    #project-02 .lampung-heading h2 {
+        font-size: 38px !important;
+    }
+
+    #project-02 .lampung-panel-heading {
+        flex-wrap: wrap !important;
+    }
+
+}
+/* =================================
+   PAGE 07–08 : PADANG PROJECT
+================================= */
+
+.padang-section {
+    padding: 42px 60px 30px;
+    background: #f6f8fc;
+    min-height: 100vh;
+    display: flex;
+    align-items: stretch;
+}
+
+.padang-wrap {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.padang-header {
+    display: grid;
+    grid-template-columns: 1.45fr 0.95fr;
+    gap: 28px;
+    align-items: start;
+}
+
+.padang-heading h2 {
+    margin: 0;
+    font-size: 4.2rem;
+    line-height: 0.95;
+    color: #102b50;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+}
+
+.padang-heading h2 em {
+    font-style: italic;
+    color: #5d7fa8;
+    font-weight: 500;
+}
+
+.padang-heading p {
+    margin: 16px 0 0;
+    max-width: 760px;
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #5b6880;
+}
+
+.padang-kicker {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    color: #466b92;
+    text-transform: uppercase;
+}
+
+.padang-kicker span {
+    width: 28px;
+    height: 1px;
+    background: #466b92;
+    display: inline-block;
+}
+
+.padang-header-side {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.padang-header-info {
+    background: #ffffff;
+    border: 1px solid #dbe4ef;
+    border-radius: 16px;
+    padding: 16px 18px;
+    min-height: 74px;
+}
+
+.padang-header-info span {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    color: #7b8ca3;
+    text-transform: uppercase;
+}
+
+.padang-header-info strong {
+    font-size: 1rem;
+    color: #102b50;
+    line-height: 1.45;
+}
+
+.padang-performance {
+    display: grid;
+    grid-template-columns: 0.7fr 1fr 1fr;
+    gap: 14px;
+    align-items: stretch;
+}
+
+.padang-performance-intro,
+.padang-score-card,
+.padang-panel {
+    background: #ffffff;
+    border: 1px solid #dbe4ef;
+    border-radius: 18px;
+}
+
+.padang-performance-intro {
+    padding: 18px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.padang-performance-intro span {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    color: #7b8ca3;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.padang-performance-intro strong {
+    color: #102b50;
+    font-size: 1rem;
+}
+
+.padang-score-card {
+    padding: 16px 18px;
+}
+
+.padang-score-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.padang-score-top span {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    color: #7b8ca3;
+    text-transform: uppercase;
+}
+
+.padang-score-top strong {
+    font-size: 1.1rem;
+    color: #102b50;
+}
+
+.padang-progress {
+    height: 8px;
+    border-radius: 999px;
+    background: #e9eff6;
+    overflow: hidden;
+}
+
+.padang-progress i {
+    display: block;
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #102b50, #6f91b7);
+}
+
+.padang-main-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 0.95fr;
+    gap: 16px;
+    align-items: stretch;
+    flex: 1;
+}
+
+.padang-right-stack {
+    display: grid;
+    grid-template-rows: auto auto;
+    gap: 16px;
+}
+
+.padang-panel {
+    padding: 14px;
+    overflow: hidden;
+}
+
+.padang-panel-heading {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.padang-panel-heading span:first-child {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    color: #7b8ca3;
+    text-transform: uppercase;
+}
+
+.padang-panel-heading h3 {
+    margin: 0;
+    font-size: 1rem;
+    color: #102b50;
+    line-height: 1.35;
+}
+
+.padang-panel-label {
+    background: #eef3f9;
+    color: #5f7fa1;
+    border-radius: 999px;
+    padding: 6px 10px;
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    white-space: nowrap;
+}
+
+.padang-architecture-image,
+.padang-graphs-image,
+.padang-documentation-image {
+    width: 100%;
+    display: block;
+    object-fit: contain;
+    border-radius: 14px;
+    background: #f8fbff;
+}
+
+.padang-architecture-image {
+    height: 500px;
+}
+
+.padang-graphs-image {
+    height: 350px;
+}
+
+.padang-panel-caption {
+    margin: 10px 2px 0;
+    font-size: 0.8rem;
+    line-height: 1.5;
+    color: #6f7f92;
+}
+
+.padang-component-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.padang-component-card {
+    border: 1px solid #e2eaf3;
+    background: #f9fbfe;
+    border-radius: 14px;
+    padding: 12px;
+    min-height: 96px;
+}
+
+.padang-component-card small {
+    display: block;
+    font-size: 0.7rem;
+    color: #7b8ca3;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.padang-component-card strong {
+    display: block;
+    font-size: 0.96rem;
+    color: #102b50;
+    margin-bottom: 6px;
+}
+
+.padang-component-card span {
+    font-size: 0.78rem;
+    color: #75859a;
+    line-height: 1.45;
+}
+
+/* PAGE 2 */
+.padang-results-grid {
+    display: grid;
+    grid-template-columns: 1.22fr 0.88fr;
+    gap: 16px;
+    flex: 1;
+}
+
+.padang-results-side {
+    display: grid;
+    grid-template-rows: auto auto 1fr;
+    gap: 16px;
+}
+
+.padang-table-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.padang-table-block {
+    border: 1px solid #e3ebf4;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #fbfdff;
+}
+
+.padang-table-block h4 {
+    margin: 0;
+    padding: 11px 14px;
+    font-size: 0.92rem;
+    color: #102b50;
+    border-bottom: 1px solid #e3ebf4;
+    background: #f3f7fb;
+}
+
+.padang-table-block table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.padang-table-block th,
+.padang-table-block td {
+    padding: 10px 12px;
+    text-align: left;
+    font-size: 0.8rem;
+    color: #4f6076;
+    border-bottom: 1px solid #edf2f7;
+}
+
+.padang-table-block th {
+    font-weight: 700;
+    color: #102b50;
+    background: #fcfdff;
+}
+
+.padang-summary-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.padang-summary-card {
+    border-radius: 14px;
+    background: #f6f9fc;
+    border: 1px solid #e1e9f2;
+    padding: 14px 12px;
+    text-align: center;
+}
+
+.padang-summary-card span {
+    display: block;
+    font-size: 0.72rem;
+    color: #7b8ca3;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 700;
+}
+
+.padang-summary-card strong {
+    color: #102b50;
+    font-size: 1.1rem;
+}
+
+.padang-description-text {
+    margin: 0;
+    font-size: 0.88rem;
+    line-height: 1.75;
+    color: #5b6880;
+}
+
+.padang-documentation-image {
+    height: 360px;
+}
+
+.padang-footer {
+    margin-top: auto;
+    padding-top: 8px;
+    border-top: 1px solid #dbe4ef;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #7b8ca3;
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1280px) {
+    .padang-heading h2 {
+        font-size: 3.5rem;
+    }
+
+    .padang-architecture-image {
+        height: 360px;
+    }
+
+    .padang-graphs-image,
+    .padang-documentation-image {
+        height: 300px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .padang-header,
+    .padang-main-grid,
+    .padang-results-grid,
+    .padang-performance {
+        grid-template-columns: 1fr;
+    }
+
+    .padang-header-side,
+    .padang-summary-cards,
+    .padang-component-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .padang-right-stack,
+    .padang-results-side {
+        grid-template-rows: auto;
+    }
+}
+
+/* ==========================================
+   PADANG PAGE 01 — HEADER REFINEMENT
+========================================== */
+
+.padang-page-one .padang-header-side {
+    display: grid !important;
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr)) !important;
+
+    gap: 10px !important;
+    width: 100% !important;
+    min-width: 0 !important;
+}
+
+.padang-page-one .padang-header-info {
+    padding: 12px 14px !important;
+    min-height: 0 !important;
+}
+
+
+/* PERFORMANCE — RIGHT TOP */
+
+.padang-page-one .padang-performance {
+    grid-column: 1 / -1 !important;
+
+    display: grid !important;
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr)) !important;
+
+    width: 100% !important;
+
+    gap: 8px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.padang-page-one .padang-performance-intro {
+    grid-column: 1 / -1 !important;
+
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    flex-wrap: wrap !important;
+
+    gap: 10px !important;
+
+    background: transparent !important;
+    border: none !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.padang-page-one .padang-performance-intro span {
+    margin: 0 !important;
+    font-size: 9px !important;
+}
+
+.padang-page-one .padang-performance-intro strong {
+    font-family: Georgia, serif !important;
+    font-size: 18px !important;
+    font-weight: 400 !important;
+}
+
+
+/* ACCURACY & PRECISION */
+
+.padang-page-one .padang-score-card {
+    padding: 10px 14px !important;
+    min-width: 0 !important;
+}
+
+.padang-page-one .padang-score-top {
+    margin-bottom: 6px !important;
+}
+
+.padang-page-one .padang-score-top strong {
+    font-family: Georgia, serif !important;
+    font-size: 25px !important;
+    font-weight: 400 !important;
+}
+
+.padang-page-one .padang-progress {
+    height: 6px !important;
+}
+
+
+/* COMPACT DESKTOP HEADER */
+
+@media screen and (min-width: 1025px) {
+
+    .padang-page-one .padang-header {
+        grid-template-columns:
+            minmax(0, 1.2fr)
+            minmax(0, 1fr) !important;
+
+        align-items: center !important;
+        gap: 25px !important;
+
+        margin-bottom: 0 !important;
+    }
+
+    .padang-page-one .padang-heading h2 {
+        font-size: clamp(36px, 3.3vw, 52px) !important;
+        font-family: Georgia, serif !important;
+        font-weight: 400 !important;
+        line-height: 1.05 !important;
+    }
+
+    .padang-page-one .padang-heading p {
+        font-size: 13px !important;
+        line-height: 1.7 !important;
+        margin-top: 12px !important;
+    }
+
+    .padang-page-one .padang-kicker {
+        margin-bottom: 10px !important;
+    }
+
+    .padang-page-one .padang-wrap {
+        gap: 12px !important;
+    }
+
+    .padang-page-one {
+        padding-top: 30px !important;
+        padding-bottom: 25px !important;
+    }
+
+}
+/* ==========================================
+   PADANG — COMPACT MONITORING COMPONENTS
+========================================== */
+
+@media screen and (min-width: 1025px) {
+
+    .padang-page-one .padang-components-panel {
+        padding: 10px 12px !important;
+    }
+
+    .padang-page-one .padang-components-panel
+    .padang-panel-heading {
+        margin-bottom: 8px !important;
+    }
+
+    .padang-page-one .padang-component-grid {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr)) !important;
+
+        gap: 6px !important;
+    }
+
+    .padang-page-one .padang-component-card {
+        min-height: 0 !important;
+        height: auto !important;
+
+        padding: 7px 10px !important;
+        border-radius: 8px !important;
+    }
+
+    .padang-page-one .padang-component-card small {
+        font-size: 9px !important;
+        margin-bottom: 3px !important;
+    }
+
+    .padang-page-one .padang-component-card strong {
+        font-size: 12px !important;
+        margin-bottom: 3px !important;
+        line-height: 1.2 !important;
+    }
+
+    .padang-page-one .padang-component-card span {
+        font-size: 10px !important;
+        line-height: 1.2 !important;
+    }
+
+    .padang-page-one .padang-right-stack {
+        grid-template-rows: auto minmax(0, 1fr) !important;
+        gap: 10px !important;
+    }
+
+}
+/* ==========================================
+   PADANG — EXTRA COMPACT COMPONENTS
+========================================== */
+
+@media screen and (min-width: 1025px) {
+
+    .padang-page-one .padang-components-panel {
+        padding: 8px 10px !important;
+    }
+
+    .padang-page-one .padang-components-panel
+    .padang-panel-heading {
+        margin-bottom: 5px !important;
+    }
+
+    .padang-page-one .padang-component-grid {
+        gap: 4px !important;
+    }
+
+    .padang-page-one .padang-component-card {
+        min-height: 0 !important;
+        height: auto !important;
+
+        padding: 4px 8px !important;
+        border-radius: 6px !important;
+    }
+
+    .padang-page-one .padang-component-card small {
+        font-size: 8px !important;
+        margin-bottom: 1px !important;
+        line-height: 1 !important;
+    }
+
+    .padang-page-one .padang-component-card strong {
+        font-size: 11px !important;
+        margin-bottom: 1px !important;
+        line-height: 1.1 !important;
+    }
+
+    .padang-page-one .padang-component-card span {
+        display: block !important;
+        font-size: 9px !important;
+        line-height: 1.1 !important;
+    }
+
+    .padang-page-one .padang-right-stack {
+        grid-template-rows: auto minmax(0, 1fr) !important;
+        gap: 8px !important;
+    }
+
+}
+/* ==========================================
+   PADANG — COMPACT HEADER & PERFORMANCE
+========================================== */
+
+@media screen and (min-width: 1025px) {
+
+    /* JARAK ANTARKOTAK */
+    .padang-page-one .padang-header-side {
+        gap: 8px !important;
+    }
+
+
+    /* PROJECT LOCATION & MONITORING TYPE */
+    .padang-page-one .padang-header-info {
+        padding: 12px 14px !important;
+
+        height: auto !important;
+        min-height: 0 !important;
+
+        border-radius: 10px !important;
+    }
+
+    .padang-page-one .padang-header-info span {
+        font-size: 8px !important;
+        letter-spacing: 1.5px !important;
+        margin-bottom: 4px !important;
+    }
+
+    .padang-page-one .padang-header-info strong {
+        font-size: 11px !important;
+        line-height: 1.3 !important;
+    }
+
+
+    /* PERFORMANCE OVERVIEW */
+    .padang-page-one .padang-performance {
+        gap: 8px !important;
+        margin: 0 !important;
+    }
+
+    .padang-page-one .padang-performance-intro {
+        gap: 12px !important;
+        padding: 0 !important;
+    }
+
+    .padang-page-one .padang-performance-intro span {
+        font-size: 8px !important;
+    }
+
+    .padang-page-one .padang-performance-intro strong {
+        font-size: 17px !important;
+    }
+
+
+    /* KOTAK ACCURACY & PRECISION */
+    .padang-page-one .padang-score-card {
+        padding: 9px 14px !important;
+
+        height: auto !important;
+        min-height: 0 !important;
+
+        border-radius: 10px !important;
+    }
+
+    .padang-page-one .padang-score-top {
+        margin-bottom: 5px !important;
+    }
+
+    .padang-page-one .padang-score-top span {
+        font-size: 8px !important;
+        letter-spacing: 1.5px !important;
+    }
+
+    .padang-page-one .padang-score-top strong {
+        font-size: 24px !important;
+        line-height: 1 !important;
+    }
+
+    .padang-page-one .padang-progress {
+        height: 5px !important;
+    }
+
+}
+/* ==========================================
+   PAGE 08 — PADANG RESULTS COMPACT LAYOUT
+========================================== */
+
+@media screen and (min-width: 1025px) {
+
+    /* UKURAN HALAMAN */
+
+    .padang-page-two {
+        width: 100% !important;
+        min-height: 100svh !important;
+        height: auto !important;
+
+        padding: 28px 4% 20px !important;
+        box-sizing: border-box !important;
+    }
+
+    .padang-page-two .padang-wrap {
+        width: 100% !important;
+        max-width: 1440px !important;
+        gap: 12px !important;
+    }
+
+
+    /* HEADER — SATU BARIS */
+
+    .padang-page-two .padang-header {
+        display: block !important;
+        margin: 0 !important;
+    }
+
+    .padang-page-two .padang-heading {
+        width: 100% !important;
+        max-width: none !important;
+    }
+
+    .padang-page-two .padang-kicker {
+        font-size: 10px !important;
+        margin-bottom: 10px !important;
+    }
+
+    .padang-page-two .padang-heading h2 {
+        font-family: Georgia, serif !important;
+        font-size: clamp(36px, 3.4vw, 56px) !important;
+        font-weight: 400 !important;
+        line-height: 1.05 !important;
+    }
+
+    .padang-page-two .padang-heading p {
+        max-width: 100% !important;
+
+        font-size: 13px !important;
+        line-height: 1.6 !important;
+
+        margin-top: 10px !important;
+    }
+
+
+    /* MAIN GRID */
+
+    .padang-page-two .padang-results-grid {
+        grid-template-columns:
+            minmax(0, 1.25fr)
+            minmax(0, 1fr) !important;
+
+        gap: 12px !important;
+        flex: 1 !important;
+        min-height: 0 !important;
+    }
+
+    .padang-page-two .padang-panel {
+        min-width: 0 !important;
+        min-height: 0 !important;
+        padding: 12px !important;
+        border-radius: 12px !important;
+    }
+
+    .padang-page-two .padang-panel-heading {
+        margin-bottom: 8px !important;
+    }
+
+    .padang-page-two .padang-panel-heading h3 {
+        font-family: Georgia, serif !important;
+        font-size: 19px !important;
+        font-weight: 400 !important;
+    }
+
+
+    /* ======================================
+       MONITORING RECORDS — TABEL
+    ====================================== */
+
+    .padang-page-two .padang-table-panel {
+        gap: 8px !important;
+    }
+
+    .padang-page-two .padang-table-block {
+        border-radius: 8px !important;
+    }
+
+    .padang-page-two .padang-table-block h4 {
+        font-size: 12px !important;
+        padding: 7px 10px !important;
+    }
+
+    .padang-page-two .padang-table-block th,
+    .padang-page-two .padang-table-block td {
+        font-size: 11px !important;
+        line-height: 1.4 !important;
+
+        padding: 6px 10px !important;
+    }
+
+
+    /* ======================================
+       RIGHT COLUMN
+    ====================================== */
+
+    .padang-page-two .padang-results-side {
+        grid-template-rows:
+            auto auto minmax(0, 1fr) !important;
+
+        gap: 10px !important;
+        min-width: 0 !important;
+    }
+
+
+    /* PERFORMANCE SUMMARY */
+
+    .padang-page-two .padang-summary-cards {
+        gap: 6px !important;
+    }
+
+    .padang-page-two .padang-summary-card {
+        padding: 8px 10px !important;
+        border-radius: 8px !important;
+    }
+
+    .padang-page-two .padang-summary-card span {
+        font-size: 9px !important;
+        margin-bottom: 4px !important;
+    }
+
+    .padang-page-two .padang-summary-card strong {
+        font-size: 16px !important;
+    }
+
+
+    /* IMPLEMENTATION NOTES */
+
+    .padang-page-two .padang-description-text {
+        font-size: 11px !important;
+        line-height: 1.5 !important;
+    }
+
+
+    /* FIELD DOCUMENTATION */
+
+    .padang-page-two .padang-documentation-image {
+        display: block !important;
+
+        width: 100% !important;
+        height: clamp(150px, 24svh, 240px) !important;
+
+        max-height: none !important;
+
+        object-fit: contain !important;
+        object-position: center !important;
+
+        border-radius: 8px !important;
+    }
+
+    .padang-page-two .padang-panel-caption {
+        font-size: 10px !important;
+        line-height: 1.5 !important;
+        margin-top: 6px !important;
+    }
+
+
+    /* FOOTER */
+
+    .padang-page-two .padang-footer {
+        margin-top: auto !important;
+        padding-top: 10px !important;
+        font-size: 9px !important;
+    }
+
+}
+
+/* ==========================================
+   PAGE 08 — PADANG RESULTS FINAL LAYOUT
+========================================== */
+
+
+/* PROJECT DESCRIPTION — BELOW TABLE */
+
+.padang-page-two .padang-table-panel
+.padang-description-panel {
+
+    width: 100% !important;
+
+    margin-top: auto !important;
+    padding: 12px 14px !important;
+
+    background: #F3F7FB !important;
+
+    border: 1px solid #D8E1EC !important;
+    border-radius: 8px !important;
+}
+
+.padang-page-two .padang-description-panel
+.padang-panel-heading {
+
+    margin-bottom: 6px !important;
+}
+
+.padang-page-two .padang-description-text {
+
+    font-size: 11px !important;
+    line-height: 1.6 !important;
+
+    margin: 0 !important;
+}
+
+
+/* ==========================================
+   DESKTOP SETTINGS
+========================================== */
+
+@media screen and (min-width: 1025px) {
+
+
+    /* MAIN SECTION */
+
+    .padang-page-two {
+
+        width: 100% !important;
+
+        height: auto !important;
+        min-height: 100svh !important;
+
+        padding: 28px 4% 20px !important;
+
+        box-sizing: border-box !important;
+    }
+
+    .padang-page-two .padang-wrap {
+
+        width: 100% !important;
+        max-width: 1440px !important;
+
+        gap: 12px !important;
+    }
+
+
+    /* ======================================
+       HEADER
+    ====================================== */
+
+    .padang-page-two .padang-header {
+
+        display: block !important;
+        margin: 0 !important;
+    }
+
+    .padang-page-two .padang-heading {
+
+        width: 100% !important;
+        max-width: none !important;
+    }
+
+    .padang-page-two .padang-kicker {
+
+        font-size: 10px !important;
+        margin-bottom: 10px !important;
+    }
+
+    .padang-page-two .padang-heading h2 {
+
+        font-family: Georgia, serif !important;
+
+        font-size: clamp(36px, 3.4vw, 56px) !important;
+
+        font-weight: 400 !important;
+        line-height: 1.05 !important;
+    }
+
+    .padang-page-two .padang-heading p {
+
+        max-width: 100% !important;
+
+        font-size: 13px !important;
+        line-height: 1.6 !important;
+
+        margin-top: 10px !important;
+    }
+
+
+    /* ======================================
+       MAIN GRID
+    ====================================== */
+
+    .padang-page-two .padang-results-grid {
+
+        display: grid !important;
+
+        grid-template-columns:
+            minmax(0, 1.25fr)
+            minmax(0, 1fr) !important;
+
+        gap: 12px !important;
+
+        flex: 1 !important;
+
+        min-height: 0 !important;
+
+        align-items: stretch !important;
+    }
+
+
+    /* GLOBAL PANEL */
+
+    .padang-page-two .padang-panel {
+
+        min-width: 0 !important;
+        min-height: 0 !important;
+
+        padding: 12px !important;
+
+        border-radius: 12px !important;
+    }
+
+    .padang-page-two .padang-panel-heading {
+
+        margin-bottom: 8px !important;
+    }
+
+    .padang-page-two .padang-panel-heading h3 {
+
+        font-family: Georgia, serif !important;
+
+        font-size: 19px !important;
+        font-weight: 400 !important;
+    }
+
+
+    /* ======================================
+       LEFT COLUMN — TABLE
+    ====================================== */
+
+    .padang-page-two .padang-table-panel {
+
+        display: flex !important;
+        flex-direction: column !important;
+
+        gap: 8px !important;
+    }
+
+    .padang-page-two .padang-table-block {
+
+        border-radius: 8px !important;
+        flex-shrink: 0 !important;
+    }
+
+    .padang-page-two .padang-table-block h4 {
+
+        font-size: 12px !important;
+
+        padding: 7px 10px !important;
+    }
+
+    .padang-page-two .padang-table-block th,
+    .padang-page-two .padang-table-block td {
+
+        font-size: 11px !important;
+        line-height: 1.4 !important;
+
+        padding: 6px 10px !important;
+    }
+
+
+    /* DESCRIPTION BELOW TABLE */
+
+    .padang-page-two .padang-table-panel
+    .padang-description-panel {
+
+        margin-top: auto !important;
+
+        padding: 10px 12px !important;
+
+        flex-shrink: 0 !important;
+    }
+
+
+    /* ======================================
+       RIGHT COLUMN
+    ====================================== */
+
+    .padang-page-two .padang-results-side {
+
+        display: grid !important;
+
+        grid-template-rows:
+            auto minmax(0, 1fr) !important;
+
+        gap: 10px !important;
+
+        min-width: 0 !important;
+        min-height: 0 !important;
+    }
+
+
+    /* ======================================
+       PERFORMANCE SUMMARY
+    ====================================== */
+
+    .padang-page-two .padang-summary-cards {
+
+        display: grid !important;
+
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr)) !important;
+
+        gap: 6px !important;
+    }
+
+    .padang-page-two .padang-summary-card {
+
+        padding: 8px 10px !important;
+
+        border-radius: 8px !important;
+    }
+
+    .padang-page-two .padang-summary-card span {
+
+        font-size: 9px !important;
+
+        margin-bottom: 4px !important;
+    }
+
+    .padang-page-two .padang-summary-card strong {
+
+        font-size: 16px !important;
+    }
+
+
+    /* ======================================
+       PROJECT DOCUMENTATION
+    ====================================== */
+
+    .padang-page-two .padang-documentation-panel {
+
+        display: flex !important;
+        flex-direction: column !important;
+
+        min-height: 0 !important;
+
+        padding: 12px !important;
+    }
+
+
+    /* DOCUMENTATION IMAGE — 1:1 */
+
+    .padang-page-two .padang-documentation-image {
+
+        display: block !important;
+
+        width: min(100%, 380px) !important;
+        height: auto !important;
+
+        aspect-ratio: 1 / 1 !important;
+
+        min-height: 0 !important;
+        max-height: 43svh !important;
+
+        object-fit: contain !important;
+        object-position: center !important;
+
+        margin: auto !important;
+
+        background: transparent !important;
+
+        border-radius: 8px !important;
+
+        transform: none !important;
+    }
+
+
+    /* IMAGE CAPTION */
+
+    .padang-page-two .padang-panel-caption {
+
+        font-size: 10px !important;
+        line-height: 1.5 !important;
+
+        margin-top: 6px !important;
+    }
+
+    .padang-page-two .padang-documentation-panel
+    .padang-panel-caption {
+
+        text-align: center !important;
+
+        margin-top: 8px !important;
+    }
+
+
+    /* ======================================
+       FOOTER
+    ====================================== */
+
+    .padang-page-two .padang-footer {
+
+        margin-top: auto !important;
+
+        padding-top: 10px !important;
+
+        font-size: 9px !important;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media screen and (max-width: 1024px) {
+
+    .padang-page-two {
+
+        height: auto !important;
+
+        padding: 35px 5% !important;
+    }
+
+    .padang-page-two .padang-results-grid {
+
+        grid-template-columns:
+            minmax(0, 1fr) !important;
+    }
+
+    .padang-page-two .padang-results-side {
+
+        grid-template-rows: auto auto !important;
+    }
+
+    .padang-page-two .padang-documentation-image {
+
+        width: 100% !important;
+        max-width: 450px !important;
+
+        height: auto !important;
+        max-height: none !important;
+
+        aspect-ratio: 1 / 1 !important;
+
+        object-fit: contain !important;
+
+        margin: 0 auto !important;
+    }
+
+    .padang-page-two .padang-description-panel {
+
+        margin-top: 8px !important;
+    }
+
+    .padang-page-two .padang-table-block {
+
+        overflow-x: auto !important;
+    }
+
+}
+
+/* ==========================================
+   PAGE 09 — BIG RUFEI FINAL REFINEMENT
+========================================== */
+
+
+/* ==========================================
+   GITHUB REPOSITORY BUTTON
+========================================== */
+
+#project-04 .p04-github-button {
+
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+
+    gap: 8px !important;
+
+    width: 100% !important;
+
+    margin-top: auto !important;
+    padding: 11px 10px !important;
+
+    background: #102B50 !important;
+    color: #FFFFFF !important;
+
+    border: 1px solid #102B50 !important;
+    border-radius: 8px !important;
+
+    font-size: 11px !important;
+    font-weight: 600 !important;
+
+    text-decoration: none !important;
+
+    transition: 0.2s ease;
+}
+
+#project-04 .p04-github-button:hover {
+
+    background: #345D89 !important;
+    border-color: #345D89 !important;
+}
+
+#project-04 .p04-github-button svg {
+
+    flex-shrink: 0;
+}
+
+
+/* ==========================================
+   DEVELOPMENT TAGS
+========================================== */
+
+#project-04 .p04-development-tags {
+
+    display: flex !important;
+    flex-wrap: wrap !important;
+
+    gap: 6px !important;
+
+    margin-top: 10px !important;
+}
+
+#project-04 .p04-development-tags span {
+
+    padding: 6px 8px !important;
+
+    background: #F1F5FA !important;
+
+    border: 1px solid #D8E1EC !important;
+    border-radius: 5px !important;
+
+    font-size: 10px !important;
+    font-weight: 500 !important;
+
+    color: #102B50 !important;
+}
+
+
+/* ==========================================
+   KEY FEATURES TEXT
+========================================== */
+
+#project-04 .p04-feature-text {
+
+    min-width: 0 !important;
+}
+
+#project-04 .p04-feature-text strong {
+
+    display: block !important;
+
+    font-size: 12px !important;
+    line-height: 1.3 !important;
+
+    color: #102B50 !important;
+
+    margin-bottom: 4px !important;
+}
+
+#project-04 .p04-feature-text p {
+
+    font-size: 10px !important;
+    line-height: 1.5 !important;
+    font-weight: 400 !important;
+
+    color: #64748B !important;
+
+    margin: 0 !important;
+}
+
+
+/* ==========================================
+   CLICKABLE IMAGE
+========================================== */
+
+#project-04 .p04-image-frame a {
+
+    display: block !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    cursor: zoom-in;
+}
+
+#project-04 .p04-image-frame img {
+
+    display: block !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    max-width: 100% !important;
+
+    object-fit: contain !important;
+    object-position: center !important;
+
+    transform: none !important;
+
+    margin: 0 !important;
+}
+
+
+/* ==========================================
+   DESKTOP LAYOUT
+========================================== */
+
+@media screen and (min-width: 1025px) {
+
+
+    /* MAIN SECTION */
+
+    #project-04 {
+
+        width: 100% !important;
+
+        min-height: 100svh !important;
+        height: auto !important;
+        max-height: none !important;
+
+        padding: 28px 4% 22px !important;
+
+        display: flex !important;
+        align-items: center !important;
+
+        box-sizing: border-box !important;
+    }
+
+    #project-04 .p04-container {
+
+        width: 100% !important;
+        max-width: 1440px !important;
+
+        min-width: 0 !important;
+
+        margin: 0 auto !important;
+
+        display: flex !important;
+        flex-direction: column !important;
+
+        gap: 16px !important;
+    }
+
+
+
+    /* ======================================
+       HEADER
+    ====================================== */
+
+    #project-04 .p04-header {
+
+        display: grid !important;
+
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(0, 1.1fr) !important;
+
+        gap: 30px !important;
+
+        align-items: center !important;
+
+        margin: 0 !important;
+    }
+
+    #project-04 .p04-kicker {
+
+        font-size: 10px !important;
+
+        margin-bottom: 12px !important;
+    }
+
+    #project-04 .p04-intro h2 {
+
+        font-size: clamp(38px, 3.5vw, 56px) !important;
+
+        line-height: 1.02 !important;
+
+        margin: 0 0 12px !important;
+    }
+
+    #project-04 .p04-intro p {
+
+        font-size: 13px !important;
+        line-height: 1.65 !important;
+
+        max-width: 620px !important;
+
+        margin: 0 !important;
+    }
+
+
+
+    /* PROJECT INFORMATION */
+
+    #project-04 .p04-overview {
+
+        min-width: 0 !important;
+    }
+
+    #project-04 .p04-meta-grid {
+
+        display: grid !important;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr)) !important;
+
+        gap: 12px !important;
+    }
+
+    #project-04 .p04-meta-item {
+
+        min-width: 0 !important;
+
+        gap: 10px !important;
+    }
+
+    #project-04 .p04-meta-item small {
+
+        font-size: 10px !important;
+    }
+
+    #project-04 .p04-meta-item strong {
+
+        font-size: 11px !important;
+        line-height: 1.5 !important;
+    }
+
+    #project-04 .p04-tags {
+
+        gap: 6px !important;
+
+        margin-top: 15px !important;
+    }
+
+    #project-04 .p04-tags span {
+
+        padding: 6px 12px !important;
+
+        font-size: 10px !important;
+    }
+
+
+
+    /* ======================================
+       MAIN SHOWCASE — 25% / 25% / 50%
+    ====================================== */
+
+    #project-04 .p04-showcase {
+
+        display: grid !important;
+
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(0, 1fr)
+            minmax(0, 2fr) !important;
+
+        gap: 14px !important;
+
+        align-items: stretch !important;
+
+        height: auto !important;
+        min-height: 0 !important;
+
+        margin: 0 !important;
+    }
+
+    #project-04 .p04-card {
+
+        display: flex !important;
+        flex-direction: column !important;
+
+        min-width: 0 !important;
+        min-height: 0 !important;
+
+        height: auto !important;
+        max-height: none !important;
+
+        border-radius: 12px !important;
+
+        overflow: hidden !important;
+    }
+
+    #project-04 .p04-card-header {
+
+        padding: 10px 12px !important;
+
+        gap: 8px !important;
+    }
+
+    #project-04 .p04-card-header h3 {
+
+        font-size: 13px !important;
+        line-height: 1.3 !important;
+    }
+
+    #project-04 .p04-card-icon {
+
+        width: 28px !important;
+        height: 28px !important;
+
+        font-size: 11px !important;
+
+        flex-shrink: 0 !important;
+    }
+
+
+
+    /* ======================================
+       REPOSITORY & CODE IMPLEMENTATION
+    ====================================== */
+
+    #project-04 .p04-card-body {
+
+        display: flex !important;
+        flex-direction: column !important;
+
+        gap: 10px !important;
+
+        flex: 1 !important;
+
+        min-height: 0 !important;
+
+        padding: 12px !important;
+    }
+
+    #project-04 .p04-repository-card .p04-image-frame,
+    #project-04 .p04-code-card .p04-image-frame {
+
+        width: 100% !important;
+
+        height: clamp(150px, 28svh, 250px) !important;
+
+        min-height: 0 !important;
+        max-height: none !important;
+
+        padding: 0 !important;
+
+        border-radius: 7px !important;
+
+        overflow: hidden !important;
+    }
+
+    #project-04 .p04-caption {
+
+        align-items: flex-start !important;
+
+        gap: 6px !important;
+
+        margin: 0 !important;
+    }
+
+    #project-04 .p04-caption p {
+
+        font-size: 11px !important;
+        line-height: 1.55 !important;
+
+        margin: 0 !important;
+    }
+
+
+
+    /* ======================================
+       APPLICATION RESULT
+    ====================================== */
+
+    #project-04 .p04-result-body {
+
+        display: flex !important;
+        flex-direction: column !important;
+
+        gap: 8px !important;
+
+        padding: 12px !important;
+
+        flex: 1 !important;
+
+        min-height: 0 !important;
+    }
+
+    #project-04 .p04-preview {
+
+        width: 100% !important;
+        min-width: 0 !important;
+
+        margin: 0 !important;
+    }
+
+
+
+    /* LOGIN IMAGE */
+
+    #project-04 .p04-login-preview .p04-image-frame {
+
+        width: 100% !important;
+
+        height: clamp(100px, 17svh, 160px) !important;
+
+        min-height: 0 !important;
+        max-height: none !important;
+
+        padding: 0 !important;
+
+        border-radius: 8px !important;
+
+        overflow: hidden !important;
+    }
+
+
+
+    /* DASHBOARD IMAGE */
+
+    #project-04 .p04-dashboard-preview .p04-image-frame {
+
+        width: 100% !important;
+
+        height: clamp(150px, 25svh, 230px) !important;
+
+        min-height: 0 !important;
+        max-height: none !important;
+
+        padding: 0 !important;
+
+        border-radius: 8px !important;
+
+        overflow: hidden !important;
+    }
+
+
+
+    /* APPLICATION CAPTION */
+
+    #project-04 .p04-preview-caption {
+
+        font-size: 11px !important;
+
+        margin-top: 5px !important;
+
+        line-height: 1.4 !important;
+    }
+
+
+
+    /* ======================================
+       KEY FEATURES
+    ====================================== */
+
+    #project-04 .p04-highlights {
+
+        display: grid !important;
+
+        grid-template-columns:
+            minmax(0, 0.7fr)
+            repeat(4, minmax(0, 1fr)) !important;
+
+        gap: 10px !important;
+
+        align-items: stretch !important;
+
+        margin: 0 !important;
+    }
+
+    #project-04 .p04-highlights-title {
+
+        display: flex !important;
+        align-items: center !important;
+    }
+
+    #project-04 .p04-highlights-title h3 {
+
+        font-size: 20px !important;
+    }
+
+    #project-04 .p04-highlight-item {
+
+        display: flex !important;
+
+        align-items: center !important;
+
+        gap: 10px !important;
+
+        min-width: 0 !important;
+        min-height: 0 !important;
+
+        padding: 10px !important;
+
+        border-radius: 10px !important;
+    }
+
+    #project-04 .p04-highlight-item > span {
+
+        width: 34px !important;
+        height: 34px !important;
+
+        font-size: 11px !important;
+
+        flex-shrink: 0 !important;
+    }
+
+
+
+    /* ======================================
+       FOOTER
+    ====================================== */
+
+    #project-04 .p04-footer {
+
+        margin-top: 0 !important;
+
+        padding-top: 10px !important;
+
+        font-size: 9px !important;
+    }
+
+}
+
+
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media screen and (max-width: 1024px) {
+
+    #project-04 {
+
+        width: 100% !important;
+
+        height: auto !important;
+        min-height: 100svh !important;
+
+        padding: 35px 5% !important;
+    }
+
+    #project-04 .p04-container {
+
+        width: 100% !important;
+
+        min-width: 0 !important;
+        max-width: 100% !important;
+    }
+
+    #project-04 .p04-header,
+    #project-04 .p04-showcase {
+
+        display: grid !important;
+
+        grid-template-columns:
+            minmax(0, 1fr) !important;
+
+        gap: 16px !important;
+
+        height: auto !important;
+    }
+
+    #project-04 .p04-card {
+
+        height: auto !important;
+        min-height: 0 !important;
+
+        min-width: 0 !important;
+    }
+
+    #project-04 .p04-card-body,
+    #project-04 .p04-result-body {
+
+        display: flex !important;
+        flex-direction: column !important;
+
+        height: auto !important;
+
+        gap: 12px !important;
+    }
+
+    #project-04 .p04-image-frame,
+    #project-04 .p04-image-frame a {
+
+        width: 100% !important;
+
+        height: auto !important;
+        min-height: 0 !important;
+        max-height: none !important;
+    }
+
+    #project-04 .p04-image-frame img {
+
+        width: 100% !important;
+
+        height: auto !important;
+        max-height: none !important;
+
+        object-fit: contain !important;
+    }
+
+    #project-04 .p04-github-button {
+
+        margin-top: 12px !important;
+    }
+
+    #project-04 .p04-highlights {
+
+        display: grid !important;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr)) !important;
+
+        gap: 10px !important;
+    }
+
+    #project-04 .p04-highlights-title {
+
+        grid-column: 1 / -1 !important;
+    }
+
+    #project-04 .p04-highlight-item {
+
+        min-width: 0 !important;
+
+        padding: 10px !important;
+    }
+
+    #project-04 .p04-footer {
+
+        flex-wrap: wrap !important;
+    }
+
+}
+
+
+@media screen and (max-width: 600px) {
+
+    #project-04 .p04-meta-grid,
+    #project-04 .p04-highlights {
+
+        grid-template-columns:
+            minmax(0, 1fr) !important;
+    }
+
+    #project-04 .p04-intro h2 {
+
+        font-size: 42px !important;
+    }
+
+}
+
+/* ==========================================
+   CONTACT — FINAL FIX
+========================================== */
+
+section.contact13-fixed {
+
+    width: 100% !important;
+    max-width: 100% !important;
+
+    min-height: 100svh !important;
+    height: auto !important;
+
+    padding: 45px 5% 20px !important;
+
+    box-sizing: border-box !important;
+
+    display: flex !important;
+
+    background: linear-gradient(
+        120deg,
+        #0D2038 0%,
+        #102B50 55%,
+        #1D4169 100%
+    ) !important;
+
+    color: #FFFFFF !important;
+}
+
+
+/* MAIN CONTAINER */
+
+.contact13-fixed .contact13-fixed-container {
+
+    width: 100% !important;
+    max-width: 1440px !important;
+
+    min-width: 0 !important;
+
+    margin: 0 auto !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+
+/* HEADER */
+
+.contact13-fixed .contact13-fixed-header {
+
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+
+    padding-bottom: 18px !important;
+
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+
+    font-size: 10px !important;
+    font-weight: 700 !important;
+    letter-spacing: 2px !important;
+
+    color: #ABC9E8 !important;
+}
+
+
+/* ==========================================
+   MAIN TWO COLUMN LAYOUT
+========================================== */
+
+.contact13-fixed .contact13-fixed-main {
+
+    display: grid !important;
+
+    grid-template-columns:
+        minmax(0, 1.1fr)
+        minmax(0, 1fr) !important;
+
+    gap: 60px !important;
+
+    align-items: center !important;
+
+    flex: 1 !important;
+
+    padding: 35px 0 !important;
+}
+
+
+/* LEFT COLUMN */
+
+.contact13-fixed .contact13-fixed-intro {
+
+    min-width: 0 !important;
+}
+
+.contact13-fixed .contact13-fixed-kicker {
+
+    font-size: 10px !important;
+    font-weight: 700 !important;
+    letter-spacing: 2px !important;
+
+    color: #ABC9E8 !important;
+
+    margin-bottom: 20px !important;
+}
+
+.contact13-fixed .contact13-fixed-intro h2 {
+
+    font-family: Arial, sans-serif !important;
+
+    font-size: clamp(45px, 5.5vw, 85px) !important;
+    font-weight: 800 !important;
+    line-height: 1.05 !important;
+
+    color: #FFFFFF !important;
+
+    margin: 0 0 24px !important;
+}
+
+.contact13-fixed .contact13-fixed-intro h2 em {
+
+    font-family: Georgia, serif !important;
+
+    font-weight: 400 !important;
+    font-style: italic !important;
+
+    color: #ABC9E8 !important;
+}
+
+.contact13-fixed .contact13-fixed-intro p {
+
+    max-width: 500px !important;
+
+    font-size: 14px !important;
+    line-height: 1.9 !important;
+
+    color: #D5E4F3 !important;
+
+    margin: 0 0 28px !important;
+}
+
+
+/* GET IN TOUCH BUTTON */
+
+.contact13-fixed .contact13-fixed-button {
+
+    display: inline-flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 25px !important;
+
+    padding: 15px 24px !important;
+
+    background: #FFFFFF !important;
+    color: #102B50 !important;
+
+    border-radius: 8px !important;
+
+    font-size: 12px !important;
+    font-weight: 700 !important;
+
+    text-decoration: none !important;
+
+    transition: 0.25s ease;
+}
+
+.contact13-fixed .contact13-fixed-button:hover {
+
+    background: #DDEAF7 !important;
+}
+
+
+/* ==========================================
+   RIGHT COLUMN
+========================================== */
+
+.contact13-fixed .contact13-fixed-information {
+
+    width: 100% !important;
+    min-width: 0 !important;
+}
+
+.contact13-fixed .contact13-fixed-information
+.contact13-fixed-kicker {
+
+    margin-bottom: 8px !important;
+}
+
+.contact13-fixed .contact13-fixed-information h3 {
+
+    font-size: 25px !important;
+    font-weight: 700 !important;
+
+    color: #FFFFFF !important;
+
+    margin: 0 0 20px !important;
+}
+
+
+/* CONTACT LIST */
+
+.contact13-fixed .contact13-new-list {
+
+    display: flex !important;
+    flex-direction: column !important;
+
+    width: 100% !important;
+    max-width: 100% !important;
+
+    min-width: 0 !important;
+
+    gap: 12px !important;
+
+    margin: 0 !important;
+}
+
+
+/* CONTACT CARD */
+
+.contact13-fixed .contact13-new-card {
+
+    display: flex !important;
+    align-items: center !important;
+
+    width: 100% !important;
+
+    min-width: 0 !important;
+
+    padding: 16px 18px !important;
+    gap: 15px !important;
+
+    box-sizing: border-box !important;
+
+    background: rgba(255,255,255,0.08) !important;
+
+    border: 1px solid rgba(255,255,255,0.15) !important;
+    border-radius: 12px !important;
+
+    color: #FFFFFF !important;
+
+    text-decoration: none !important;
+
+    transition: 0.25s ease;
+}
+
+.contact13-fixed .contact13-new-card:hover {
+
+    background: rgba(255,255,255,0.15) !important;
+
+    border-color: rgba(255,255,255,0.35) !important;
+
+    transform: translateY(-3px);
+}
+
+
+/* ==========================================
+   CONTACT LOGOS
+========================================== */
+
+.contact13-fixed .contact13-new-icon {
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 44px !important;
+    height: 44px !important;
+
+    flex-shrink: 0 !important;
+
+    background: #FFFFFF !important;
+
+    border-radius: 10px !important;
+
+    font-size: 23px !important;
+    line-height: 1 !important;
+}
+
+
+/* ORIGINAL BRAND COLORS */
+
+.contact13-fixed .contact-wa {
+
+    color: #25D366 !important;
+}
+
+.contact13-fixed .contact-linkedin {
+
+    color: #0A66C2 !important;
+}
+
+.contact13-fixed .contact-instagram {
+
+    color: #E1306C !important;
+}
+
+
+/* CONTACT TEXT */
+
+.contact13-fixed .contact13-new-text {
+
+    flex: 1 !important;
+    min-width: 0 !important;
+}
+
+.contact13-fixed .contact13-new-text small {
+
+    display: block !important;
+
+    font-size: 9px !important;
+    font-weight: 700 !important;
+    letter-spacing: 1.8px !important;
+
+    color: #ABC9E8 !important;
+
+    margin-bottom: 5px !important;
+}
+
+.contact13-fixed .contact13-new-text strong {
+
+    display: block !important;
+
+    font-size: 13px !important;
+    font-weight: 600 !important;
+
+    color: #FFFFFF !important;
+
+    overflow-wrap: anywhere !important;
+}
+
+.contact13-fixed .contact13-new-arrow {
+
+    font-size: 17px !important;
+
+    color: #ABC9E8 !important;
+
+    flex-shrink: 0 !important;
+}
+
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.contact13-fixed .contact13-fixed-footer {
+
+    display: flex !important;
+    justify-content: space-between !important;
+
+    border-top: 1px solid rgba(255,255,255,0.2);
+
+    padding-top: 15px !important;
+
+    font-size: 9px !important;
+    font-weight: 700 !important;
+    letter-spacing: 1.5px !important;
+
+    color: #FFFFFF !important;
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media screen and (max-width: 900px) {
+
+    section.contact13-fixed {
+
+        height: auto !important;
+
+        padding: 35px 6% 20px !important;
+    }
+
+    .contact13-fixed .contact13-fixed-main {
+
+        grid-template-columns: minmax(0, 1fr) !important;
+
+        gap: 40px !important;
+
+        padding: 35px 0 !important;
+    }
+
+    .contact13-fixed .contact13-fixed-intro h2 {
+
+        font-size: 48px !important;
+    }
+
+    .contact13-fixed .contact13-new-card {
+
+        padding: 14px 12px !important;
+
+        gap: 12px !important;
+    }
+
+    .contact13-fixed .contact13-new-icon {
+
+        width: 40px !important;
+        height: 40px !important;
+
+        font-size: 20px !important;
+    }
+
+    .contact13-fixed .contact13-new-text strong {
+
+        font-size: 12px !important;
+    }
+
+    .contact13-fixed .contact13-fixed-header,
+    .contact13-fixed .contact13-fixed-footer {
+
+        flex-wrap: wrap !important;
+
+        gap: 10px !important;
+    }
+
+}
+
+/* ==========================================
+   GLOBAL PORTFOLIO IMAGE LIGHTBOX
+========================================== */
+
+
+/* CLICKABLE IMAGE */
+
+[data-portfolio-zoom="true"] {
+    cursor: zoom-in !important;
+}
+
+
+/* DISABLE PAGE SCROLL WHEN OPEN */
+
+body.portfolio-lightbox-open {
+    overflow: hidden !important;
+}
+
+
+/* LIGHTBOX CONTAINER */
+
+#portfolioLightbox {
+
+    position: fixed !important;
+
+    inset: 0 !important;
+
+    width: min(94vw, 1400px) !important;
+    max-width: 94vw !important;
+    max-height: 94dvh !important;
+
+    margin: auto !important;
+    padding: 0 !important;
+
+    background: #102033 !important;
+
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 12px;
+
+    box-sizing: border-box;
+
+    overflow: auto !important;
+
+    color: #FFFFFF;
+
+    z-index: 999999 !important;
+}
+
+
+#portfolioLightbox:not([open]) {
+
+    display: none !important;
+
+}
+
+
+/* DARK BACKGROUND */
+
+#portfolioLightbox::backdrop {
+
+    background: rgba(0, 0, 0, 0.88);
+
+}
+
+
+/* LIGHTBOX CONTENT */
+
+.portfolio-lightbox-content {
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 100%;
+
+    padding: 48px 18px 16px;
+
+    box-sizing: border-box;
+}
+
+
+/* MAIN IMAGE */
+
+#portfolioLightboxImage {
+
+    display: block !important;
+
+    position: static !important;
+
+    width: auto !important;
+    height: auto !important;
+
+    max-width: 100% !important;
+    max-height: 76dvh !important;
+
+    min-width: 0 !important;
+    min-height: 0 !important;
+
+    margin: 0 auto !important;
+
+    object-fit: contain !important;
+    object-position: center !important;
+
+    transform: none !important;
+
+    border-radius: 5px;
+
+}
+
+
+/* CLOSE BUTTON */
+
+.portfolio-lightbox-close {
+
+    position: absolute !important;
+
+    top: 8px !important;
+    right: 12px !important;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 34px;
+    height: 34px;
+
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 50%;
+
+    background: rgba(255,255,255,0.1);
+
+    color: #FFFFFF;
+
+    font-size: 27px;
+    line-height: 1;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+
+}
+
+
+.portfolio-lightbox-close:hover {
+
+    background: #FFFFFF;
+
+    color: #102B50;
+
+}
+
+
+/* IMAGE INFORMATION */
+
+.portfolio-lightbox-bottom {
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+    width: 100%;
+
+    gap: 12px;
+
+    margin-top: 14px;
+
+}
+
+
+/* IMAGE CAPTION */
+
+#portfolioLightboxCaption {
+
+    flex: 1;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+
+    color: #D5E4F3;
+
+    margin: 0;
+
+}
+
+
+/* ORIGINAL IMAGE BUTTON */
+
+#portfolioLightboxOriginal {
+
+    display: inline-flex;
+
+    padding: 10px 14px;
+
+    background: #FFFFFF;
+
+    color: #102B50 !important;
+
+    border-radius: 6px;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    text-decoration: none !important;
+
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media screen and (max-width: 767px) {
+
+    #portfolioLightbox {
+
+        width: 96vw !important;
+        max-width: 96vw !important;
+
+    }
+
+    .portfolio-lightbox-content {
+
+        padding: 45px 8px 12px;
+
+    }
+
+    #portfolioLightboxImage {
+
+        max-height: 72dvh !important;
+
+    }
+
+    .portfolio-lightbox-bottom {
+
+        flex-direction: column;
+
+        text-align: center;
+
+    }
+
+    #portfolioLightboxCaption {
+
+        font-size: 11px;
+
+    }
+
+}
+
+/* ==========================================
+   PAGE 04 — SKILLS & TOOLS FINAL UPGRADE
+========================================== */
+
+
+/* MAIN SECTION */
+
+#skills.skills-section {
+
+    width: 100% !important;
+    max-width: 100% !important;
+
+    height: auto !important;
+    min-height: 100svh !important;
+    max-height: none !important;
+
+    padding: 35px 5% 25px !important;
+
+    background: #102B50 !important;
+    background-image: none !important;
+
+    display: flex !important;
+    align-items: center !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* CONTAINER */
+
+#skills .skills-container {
+
+    width: 100% !important;
+    max-width: 1440px !important;
+    min-width: 0 !important;
+
+    margin: 0 auto !important;
+}
+
+
+/* ==========================================
+   HEADER
+========================================== */
+
+#skills .skills-eyebrow {
+
+    font-size: 10px !important;
+    letter-spacing: 3px !important;
+
+    margin-bottom: 12px !important;
+
+    color: #ABC9E8 !important;
+}
+
+#skills .skills-heading-row {
+
+    margin-bottom: 24px !important;
+}
+
+#skills .skills-heading-row h2 {
+
+    font-family: Georgia, serif !important;
+
+    font-size: clamp(42px, 4vw, 65px) !important;
+
+    font-weight: 400 !important;
+    line-height: 1.05 !important;
+
+    color: #FFFFFF !important;
+}
+
+#skills .skills-heading-row h2 em {
+
+    color: #ABC9E8 !important;
+    font-weight: 400 !important;
+}
+
+
+/* ==========================================
+   SIX CATEGORY GRID
+========================================== */
+
+#skills .skills-grid {
+
+    display: grid !important;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr)) !important;
+
+    grid-template-rows: auto auto !important;
+
+    gap: 14px !important;
+
+    align-items: stretch !important;
+}
+
+
+/* WHITE CATEGORY CARD */
+
+#skills .skill-group {
+
+    width: 100% !important;
+    min-width: 0 !important;
+
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+
+    padding: 18px 16px !important;
+
+    margin: 0 !important;
+
+    background: #FFFFFF !important;
+
+    border: 1px solid #D8E1EC !important;
+    border-radius: 12px !important;
+
+    box-shadow: none !important;
+}
+
+
+/* CATEGORY HEADING */
+
+#skills .skill-group-heading {
+
+    display: flex !important;
+    align-items: center !important;
+
+    gap: 10px !important;
+
+    margin-bottom: 18px !important;
+}
+
+#skills .skill-group-heading > span {
+
+    font-family: Georgia, serif !important;
+
+    font-size: 21px !important;
+
+    color: #345D89 !important;
+}
+
+#skills .skill-group-heading h3 {
+
+    font-family: Arial, sans-serif !important;
+
+    font-size: 13px !important;
+    font-weight: 700 !important;
+
+    line-height: 1.4 !important;
+
+    color: #102B50 !important;
+}
+
+
+/* ==========================================
+   TOOLS & ICONS
+========================================== */
+
+#skills .tools-grid {
+
+    display: grid !important;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(52px, 1fr)) !important;
+
+    gap: 8px !important;
+
+    align-items: start !important;
+}
+
+
+/* SINGLE TOOL */
+
+#skills .tool-item {
+
+    display: flex !important;
+    flex-direction: column !important;
+
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    min-width: 0 !important;
+
+    gap: 8px !important;
+
+    text-align: center !important;
+}
+
+
+/* LOGO BOX */
+
+#skills .tool-icon {
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 48px !important;
+    height: 48px !important;
+
+    padding: 6px !important;
+
+    background: #FFFFFF !important;
+
+    border: 1px solid #D8E1EC !important;
+    border-radius: 10px !important;
+
+    overflow: hidden !important;
+
+    box-sizing: border-box !important;
+
+    transition: 0.25s ease;
+}
+
+#skills .tool-icon:hover {
+
+    transform: translateY(-4px);
+
+    border-color: #345D89 !important;
+}
+
+
+/* LOGO IMAGE */
+
+#skills .tool-icon img {
+
+    display: block !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    max-width: 100% !important;
+    max-height: 100% !important;
+
+    object-fit: contain !important;
+    object-position: center !important;
+
+    margin: 0 !important;
+
+    transform: none !important;
+}
+
+
+/* TOOL NAME */
+
+#skills .tool-item > span {
+
+    max-width: 100% !important;
+
+    font-size: 10px !important;
+    line-height: 1.4 !important;
+
+    font-weight: 600 !important;
+
+    color: #102B50 !important;
+
+    overflow-wrap: anywhere !important;
+
+    text-align: center !important;
+}
+
+
+/* ==========================================
+   TECHNICAL & PROFESSIONAL SKILLS
+========================================== */
+
+#skills .skills-bottom {
+
+    display: grid !important;
+
+    grid-template-columns:
+        minmax(0, 1.15fr)
+        minmax(0, 1fr) !important;
+
+    gap: 30px !important;
+
+    margin-top: 22px !important;
+    padding-top: 18px !important;
+
+    border-top: 1px solid
+        rgba(255,255,255,0.25) !important;
+}
+
+#skills .skills-list {
+
+    min-width: 0 !important;
+}
+
+#skills .skills-list h3 {
+
+    font-family: Georgia, serif !important;
+
+    font-size: 20px !important;
+    font-weight: 400 !important;
+
+    color: #FFFFFF !important;
+
+    margin-bottom: 12px !important;
+}
+
+#skills .skills-list h3 span {
+
+    font-family: Arial, sans-serif !important;
+
+    font-size: 9px !important;
+    letter-spacing: 1.5px !important;
+
+    color: #ABC9E8 !important;
+}
+
+
+/* SKILL TAGS */
+
+#skills .skill-tags {
+
+    display: flex !important;
+    flex-wrap: wrap !important;
+
+    gap: 7px !important;
+}
+
+#skills .skill-tags span {
+
+    padding: 7px 10px !important;
+
+    background: #FFFFFF !important;
+
+    border: 1px solid #FFFFFF !important;
+    border-radius: 4px !important;
+
+    font-size: 10px !important;
+    line-height: 1.3 !important;
+
+    font-weight: 500 !important;
+
+    color: #102B50 !important;
+}
+
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+#skills .skills-footer {
+
+    display: flex !important;
+    justify-content: space-between !important;
+
+    margin-top: 24px !important;
+    padding-top: 12px !important;
+
+    border-top: 1px solid
+        rgba(255,255,255,0.25) !important;
+
+    font-size: 9px !important;
+    letter-spacing: 2px !important;
+
+    color: #ABC9E8 !important;
+}
+
+
+/* ==========================================
+   COMPACT LAPTOP SCREEN
+========================================== */
+
+@media screen and (min-width: 1025px)
+and (max-height: 850px) {
+
+    #skills.skills-section {
+
+        padding-top: 25px !important;
+        padding-bottom: 20px !important;
+    }
+
+    #skills .skills-heading-row {
+
+        margin-bottom: 18px !important;
+    }
+
+    #skills .skill-group {
+
+        padding: 14px 12px !important;
+    }
+
+    #skills .skill-group-heading {
+
+        margin-bottom: 12px !important;
+    }
+
+    #skills .tool-icon {
+
+        width: 44px !important;
+        height: 44px !important;
+    }
+
+    #skills .skills-bottom {
+
+        margin-top: 18px !important;
+        padding-top: 14px !important;
+    }
+
+    #skills .skills-footer {
+
+        margin-top: 18px !important;
+    }
+
+}
+
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media screen and (max-width: 1024px) {
+
+    #skills .skills-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr)) !important;
+    }
+
+    #skills .skills-bottom {
+
+        gap: 20px !important;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media screen and (max-width: 650px) {
+
+    #skills.skills-section {
+
+        width: 100% !important;
+
+        height: auto !important;
+
+        padding: 40px 6% 25px !important;
+    }
+
+    #skills .skills-grid {
+
+        grid-template-columns:
+            minmax(0, 1fr) !important;
+
+        gap: 12px !important;
+    }
+
+    #skills .skills-heading-row h2 {
+
+        font-size: 42px !important;
+    }
+
+    #skills .tools-grid {
+
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr)) !important;
+
+        gap: 12px !important;
+    }
+
+    #skills .skill-group {
+
+        padding: 16px !important;
+    }
+
+    #skills .skills-bottom {
+
+        grid-template-columns:
+            minmax(0, 1fr) !important;
+
+        gap: 24px !important;
+    }
+
+    #skills .skills-footer {
+
+        font-size: 8px !important;
+
+        letter-spacing: 1px !important;
+    }
+
+}
+/* ==========================================
+   UNIVERSAL PORTFOLIO PAGE NUMBER
+========================================== */
+
+
+/* SEMBUNYIKAN FOOTER LAMA */
+
+.hero-footer,
+.education-footer,
+.skills-footer,
+.project-footer,
+.lampung-footer,
+.padang-footer,
+.p04-footer,
+.org-footer,
+.lab-footer,
+.vs-footer,
+.cert-footer,
+.contact13-footer,
+.contact13-fixed-footer,
+.closing-footer {
+
+    visibility: hidden !important;
+    pointer-events: none !important;
+}
+
+
+/* POSISI SETIAP HALAMAN */
+
+main > section {
+
+    position: relative !important;
+}
+
+
+/* ==========================================
+   NOMOR HALAMAN UNIVERSAL
+========================================== */
+
+.portfolio-page-number {
+
+    position: absolute !important;
+
+    right: 4% !important;
+    bottom: 18px !important;
+
+    font-family: Arial, sans-serif !important;
+
+    font-size: 11px !important;
+    font-weight: 600 !important;
+
+    letter-spacing: 2px !important;
+
+    line-height: 1 !important;
+
+    color: #102B50 !important;
+
+    background: transparent !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    border: none !important;
+
+    z-index: 10 !important;
+}
+/* ==========================================
+   NOMOR HALAMAN UNTUK BACKGROUND GELAP / BIRU
+========================================== */
+
+#home .portfolio-page-number,
+#skills .portfolio-page-number,
+#video-documentation .portfolio-page-number,
+#certificates .portfolio-page-number,
+#contact .portfolio-page-number,
+#thank-you .portfolio-page-number {
+
+    color: #FFFFFF !important;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.20);
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media screen and (max-width: 767px) {
+
+    .portfolio-page-number {
+
+        right: 6% !important;
+        bottom: 12px !important;
+
+        font-size: 10px !important;
+
+        letter-spacing: 1.5px !important;
+    }
+
+}
+
+/* ==========================================
+   PAGE 14 — IPHONE CONTACT MOCKUP
+========================================== */
+
+
+/* STATUS BAR HIDDEN ON MOBILE */
+
+#contact .contact13-phone-status {
+    display: none;
+}
+
+
+/* ==========================================
+   DESKTOP VERSION
+========================================== */
+
+@media screen and (min-width: 901px) {
+
+
+    /* MAIN LAYOUT */
+
+    #contact .contact13-fixed-main {
+
+        display: grid !important;
+
+        grid-template-columns:
+            minmax(0, 1.1fr)
+            minmax(0, 1fr) !important;
+
+        align-items: center !important;
+
+        gap: 45px !important;
+
+
+        /* DECORATIVE CIRCLES */
+
+        background-image: radial-gradient(
+            circle at 77% 50%,
+
+            rgba(255,255,255,0.025) 0px,
+            rgba(255,255,255,0.025) 210px,
+
+            rgba(255,255,255,0.08) 211px,
+            transparent 212px,
+
+            transparent 245px,
+            rgba(255,255,255,0.06) 246px,
+            transparent 247px,
+
+            transparent 280px,
+            rgba(255,255,255,0.04) 281px,
+            transparent 282px
+
+        ) !important;
+
+    }
+
+
+
+    /* ======================================
+       IPHONE MAIN FRAME
+    ====================================== */
+
+    #contact .contact13-fixed-information {
+
+        position: relative !important;
+
+        justify-self: center !important;
+
+        display: flex !important;
+        flex-direction: column !important;
+
+        width: min(100%, 350px) !important;
+
+        min-height: 500px !important;
+        height: auto !important;
+
+        padding: 18px 14px 34px !important;
+
+        box-sizing: border-box !important;
+
+        background: linear-gradient(
+            160deg,
+            #FFFFFF,
+            #EDF2F7
+        ) !important;
+
+        border: 8px solid #101820 !important;
+
+        border-radius: 44px !important;
+
+        box-shadow:
+
+            0 0 0 2px #A8B4C2,
+            0 0 0 5px #536477,
+
+            22px 25px 50px
+            rgba(0,0,0,0.25),
+
+            inset 0 0 10px
+            rgba(16,43,80,0.04)
+
+            !important;
+
+        overflow: hidden !important;
+
+    }
+
+
+
+    /* ======================================
+       DYNAMIC ISLAND
+    ====================================== */
+
+    #contact .contact13-fixed-information::before {
+
+        content: "" !important;
+
+        position: absolute !important;
+
+        top: 12px !important;
+        left: 50% !important;
+
+        transform: translateX(-50%) !important;
+
+        width: 90px !important;
+        height: 24px !important;
+
+        border-radius: 30px !important;
+
+        background: #080C12 !important;
+
+        z-index: 5 !important;
+
+    }
+
+
+
+    /* ======================================
+       IPHONE HOME INDICATOR
+    ====================================== */
+
+    #contact .contact13-fixed-information::after {
+
+        content: "" !important;
+
+        position: absolute !important;
+
+        bottom: 10px !important;
+        left: 50% !important;
+
+        transform: translateX(-50%) !important;
+
+        width: 100px !important;
+        height: 4px !important;
+
+        background: #172333 !important;
+
+        border-radius: 20px !important;
+
+    }
+
+
+
+    /* ======================================
+       IPHONE STATUS BAR
+    ====================================== */
+
+    #contact .contact13-phone-status {
+
+        display: flex !important;
+
+        align-items: center !important;
+        justify-content: space-between !important;
+
+        width: 100% !important;
+
+        padding: 0 6px !important;
+
+        margin-bottom: 28px !important;
+
+        color: #102B50 !important;
+
+        font-size: 12px !important;
+        font-weight: 700 !important;
+
+        line-height: 20px !important;
+
+    }
+
+
+    #contact .contact13-phone-indicators {
+
+        display: flex !important;
+
+        align-items: center !important;
+
+        gap: 5px !important;
+
+        font-size: 12px !important;
+
+    }
+
+
+
+    /* ======================================
+       IPHONE SCREEN TITLE
+    ====================================== */
+
+    #contact .contact13-fixed-information
+    .contact13-fixed-kicker {
+
+        font-size: 8px !important;
+
+        font-weight: 700 !important;
+
+        letter-spacing: 1.6px !important;
+
+        color: #64748B !important;
+
+        margin: 0 0 7px !important;
+
+    }
+
+
+    #contact .contact13-fixed-information h3 {
+
+        font-size: 25px !important;
+
+        font-weight: 700 !important;
+
+        line-height: 1.2 !important;
+
+        color: #102B50 !important;
+
+        margin: 0 0 20px !important;
+
+    }
+
+
+
+    /* ======================================
+       CONTACT LIST INSIDE IPHONE
+    ====================================== */
+
+    #contact .contact13-new-list {
+
+        display: flex !important;
+
+        flex-direction: column !important;
+
+        justify-content: space-between !important;
+
+        flex: 1 !important;
+
+        gap: 10px !important;
+
+        width: 100% !important;
+
+        margin: 0 !important;
+
+    }
+
+
+
+    /* CONTACT CARD */
+
+    #contact .contact13-new-card {
+
+        display: flex !important;
+
+        align-items: center !important;
+
+        gap: 10px !important;
+
+        width: 100% !important;
+
+        min-height: 65px !important;
+
+        padding: 10px !important;
+
+        box-sizing: border-box !important;
+
+        background: #FFFFFF !important;
+
+        border: 1px solid #E0E7EF !important;
+
+        border-radius: 12px !important;
+
+        text-decoration: none !important;
+
+        backdrop-filter: none !important;
+
+        box-shadow: 0 3px 8px
+            rgba(16,43,80,0.04) !important;
+
+        transition: 0.25s ease !important;
+
+    }
+
+
+    #contact .contact13-new-card:hover {
+
+        background: #E9F1FA !important;
+
+        border-color: #9FB5CB !important;
+
+        transform: translateY(-2px) !important;
+
+        box-shadow: 0 5px 15px
+            rgba(16,43,80,0.08) !important;
+
+    }
+
+
+
+    /* ======================================
+       CONTACT LOGOS
+    ====================================== */
+
+    #contact .contact13-new-icon {
+
+        width: 38px !important;
+        height: 38px !important;
+
+        flex-shrink: 0 !important;
+
+        background: #F3F6FA !important;
+
+        border: none !important;
+
+        border-radius: 9px !important;
+
+        font-size: 21px !important;
+
+    }
+
+
+    /* WHATSAPP */
+
+    #contact .contact-wa {
+
+        color: #25D366 !important;
+
+    }
+
+
+    /* LINKEDIN */
+
+    #contact .contact-linkedin {
+
+        color: #0A66C2 !important;
+
+    }
+
+
+    /* INSTAGRAM */
+
+    #contact .contact-instagram {
+
+        color: #E1306C !important;
+
+    }
+
+
+
+    /* ======================================
+       CONTACT INFORMATION
+    ====================================== */
+
+    #contact .contact13-new-text {
+
+        flex: 1 !important;
+
+        min-width: 0 !important;
+
+    }
+
+
+    #contact .contact13-new-text small {
+
+        font-size: 8px !important;
+
+        font-weight: 700 !important;
+
+        letter-spacing: 1px !important;
+
+        color: #64748B !important;
+
+        margin-bottom: 4px !important;
+
+    }
+
+
+    #contact .contact13-new-text strong {
+
+        font-size: 11px !important;
+
+        font-weight: 600 !important;
+
+        line-height: 1.4 !important;
+
+        color: #102B50 !important;
+
+        overflow-wrap: anywhere !important;
+
+    }
+
+
+    #contact .contact13-new-arrow {
+
+        font-size: 13px !important;
+
+        color: #527492 !important;
+
+    }
+
+
+
+    /* ======================================
+       PAGE NUMBER
+    ====================================== */
+
+    #contact .portfolio-page-number {
+
+        color: #FFFFFF !important;
+
+    }
+
+}
+
+
+
+/* ==========================================
+   COMPACT LAPTOP SCREEN
+========================================== */
+
+@media screen and (min-width: 901px)
+and (max-height: 760px) {
+
+    #contact .contact13-fixed-information {
+
+        width: min(100%, 320px) !important;
+
+        min-height: 600px !important;
+
+        padding: 16px 12px 28px !important;
+
+        border-radius: 38px !important;
+
+    }
+
+
+    #contact .contact13-phone-status {
+
+        margin-bottom: 20px !important;
+
+    }
+
+
+    #contact .contact13-fixed-information h3 {
+
+        font-size: 22px !important;
+
+        margin-bottom: 14px !important;
+
+    }
+
+
+    #contact .contact13-new-card {
+
+        min-height: 54px !important;
+
+        padding: 8px !important;
+
+    }
+
+
+    #contact .contact13-new-list {
+
+        gap: 8px !important;
+
+    }
+
+
+    #contact .contact13-new-icon {
+
+        width: 34px !important;
+
+        height: 34px !important;
+
+        font-size: 19px !important;
+
+    }
+
+}
+/* IPHONE — SLIM & TALL */
+
+@media screen and (min-width: 901px) {
+
+    /* UKURAN IPHONE */
+    #contact .contact13-fixed-information {
+
+        width: min(100%, 300px) !important;
+        min-height: 600px !important;
+
+        padding: 20px 14px 34px !important;
+
+        border-radius: 44px !important;
+        border: 7px solid #101820 !important;
+    }
+
+
+    /* JARAK ANTAR KONTAK */
+    #contact .contact13-new-list {
+
+        justify-content: flex-start !important;
+
+        flex: 0 0 auto !important;
+
+        gap: 10px !important;
+    }
+
+
+    /* UKURAN KARTU KONTAK */
+    #contact .contact13-new-card {
+
+        min-height: 65px !important;
+        padding: 10px !important;
+    }
+
+
+    /* JARAK STATUS BAR */
+    #contact .contact13-phone-status {
+
+        margin-bottom: 35px !important;
+    }
+
+}
